@@ -101,8 +101,8 @@ Playwright E2E는 프로젝트 개발 서버를 격리 포트에서 실행해 �
 ## 자산·지원 스킬 상태
 
 - `src/components/StartMissionIllustration.tsx`의 기존 인라인 SVG, `public/favicon.svg`, `public/audio/ko/*.mp3`는 맥락·접근성·출처 안전성 때문에 유지했다.
-- `references/asset-safety.md`를 읽고 자산 분류를 `work/education-webapp-redesign-assets.md`에 기록했다. `$imagegen` 지침(`/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`)도 읽었으나 새 raster 이미지가 필요하지 않아 생성 호출은 하지 않았다.
-- `$impeccable`(`/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md`), `$ui-ux-pro-max`(`/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md`), `$redesign-existing-projects`(`/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md`)를 실제 경로에서 읽고 역할에 맞게 적용했다. `detect.mjs`는 1회 실행해 `[]`를 반환했으며, `$ui-ux-pro-max` 검색은 semantic HTML·focus·touch·reduced motion 기준을 확인하는 데 사용했다.
+- `references/asset-safety.md`를 읽고 자산 분류를 `work/education-webapp-redesign-assets.md`에 기록했다. `$imagegen` 지침(`~/.codex/skills/imagegen/SKILL.md`)도 읽었으나 새 raster 이미지가 필요하지 않아 생성 호출은 하지 않았다.
+- `$impeccable`(`~/.codex/skills/impeccable/SKILL.md`), `$ui-ux-pro-max`(`~/.codex/skills/ui-ux-pro-max/SKILL.md`), `$redesign-existing-projects`(`~/.codex/skills/redesign-existing-projects/SKILL.md`)를 실제 경로에서 읽고 역할에 맞게 적용했다. `detect.mjs`는 1회 실행해 `[]`를 반환했으며, `$ui-ux-pro-max` 검색은 semantic HTML·focus·touch·reduced motion 기준을 확인하는 데 사용했다.
 
 ## 남은 사람 검토
 

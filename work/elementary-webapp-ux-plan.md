@@ -206,13 +206,13 @@ npm run test:e2e
 # 예상: learner-flow, accessibility, privacy Playwright가 통과하고 외부 요청이 없다.
 
 # Impeccable 최종 detector
-node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src
+node ~/.codex/skills/impeccable/scripts/detect.mjs --json src
 # 예상: []
 
 # 대화형 브라우저 증거
-/Users/kimhongnyeon/.codex/skills/playwright/scripts/playwright_cli.sh --session pattern-ux-final open http://127.0.0.1:5182/
-/Users/kimhongnyeon/.codex/skills/playwright/scripts/playwright_cli.sh --session pattern-ux-final resize 375 812
-/Users/kimhongnyeon/.codex/skills/playwright/scripts/playwright_cli.sh --session pattern-ux-final snapshot
+~/.codex/skills/playwright/scripts/playwright_cli.sh --session pattern-ux-final open http://127.0.0.1:5182/
+~/.codex/skills/playwright/scripts/playwright_cli.sh --session pattern-ux-final resize 375 812
+~/.codex/skills/playwright/scripts/playwright_cli.sh --session pattern-ux-final snapshot
 # 예상: 단계 전환 뒤 focus region active, scrollY 0, 진행 문장과 선로 안내가 보인다.
 ```
 

@@ -3,9 +3,9 @@
 ## Review basis
 
 - Project: `/Volumes/ External Drive 256G/Dev2/codex/pattern-unit-engine-room`
-- Safety rules: `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md`
+- Safety rules: `~/.codex/skills/education-webapp-redesign/references/asset-safety.md`
 - Decision: existing assets communicate the learning context without factual claims, external tracking, or broken references. No new image is needed for this redesign.
-- Skill status (2026-08-30): `$imagegen` instructions were read from `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`. The tool was not called because the existing inline SVG already explains the departure mission and adding a decorative raster would not improve the learning goal.
+- Skill status (2026-08-30): `$imagegen` instructions were read from `~/.codex/skills/imagegen/SKILL.md`. The tool was not called because the existing inline SVG already explains the departure mission and adding a decorative raster would not improve the learning goal.
 
 ## Asset map
 

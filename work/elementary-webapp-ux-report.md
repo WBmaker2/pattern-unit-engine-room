@@ -74,7 +74,7 @@
 - `npm run check:size`: source-size 테스트 통과
 - `git diff --check`: 출력 없음
 - `npm run test:e2e`: **16 passed** (accessibility, learner-flow, privacy, axe 포함)
-- `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src`: `[]`
+- `node ~/.codex/skills/impeccable/scripts/detect.mjs --json src`: `[]`
 
 ### 대화형 Playwright
 

@@ -213,11 +213,11 @@ tests/e2e/
 
 | 역할 | 실제 경로 | 실행 상태 | 적용 결과 |
 |---|---|---|---|
-| 교육용 리디자인 오케스트레이션 | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md` | 읽기 완료 | 계획→감사→디자인 시스템→기존 구조 구현→자산 검토→QA 순서를 지켰다. |
-| 초기·최종 품질 감사 | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` | 읽기 완료, `context.mjs`와 `detect.mjs` 각 1회 실행 | `detect.mjs` 결과 `[]`; 반복 탐지는 실행하지 않았다. |
-| 디자인 시스템 검색 | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md` | 읽기 완료, `search.py --design-system` 및 접근성·React·타이포 검색 실행 | 기존 light 토큰·48px·semantic HTML·focus·reduced motion 원칙과 충돌하는 외부 폰트·dark mode 제안은 적용하지 않았다. |
-| 기존 앱 리디자인 구현 | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` | 읽기 완료, 기존 Vite + React 구조에 적용 | 새 프레임워크 없이 공통 여정·헤더·행동 레일·피드백 계층을 통합했다. |
-| 이미지 자산 판단 | `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md` 및 `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md` | 읽기 완료, 생성 호출은 생략 | 기존 인라인 SVG와 로컬 MP3가 학습 맥락을 충족하므로 새 이미지·외부 요청을 추가하지 않았다. |
+| 교육용 리디자인 오케스트레이션 | `~/.codex/skills/education-webapp-redesign/SKILL.md` | 읽기 완료 | 계획→감사→디자인 시스템→기존 구조 구현→자산 검토→QA 순서를 지켰다. |
+| 초기·최종 품질 감사 | `~/.codex/skills/impeccable/SKILL.md` | 읽기 완료, `context.mjs`와 `detect.mjs` 각 1회 실행 | `detect.mjs` 결과 `[]`; 반복 탐지는 실행하지 않았다. |
+| 디자인 시스템 검색 | `~/.codex/skills/ui-ux-pro-max/SKILL.md` | 읽기 완료, `search.py --design-system` 및 접근성·React·타이포 검색 실행 | 기존 light 토큰·48px·semantic HTML·focus·reduced motion 원칙과 충돌하는 외부 폰트·dark mode 제안은 적용하지 않았다. |
+| 기존 앱 리디자인 구현 | `~/.codex/skills/redesign-existing-projects/SKILL.md` | 읽기 완료, 기존 Vite + React 구조에 적용 | 새 프레임워크 없이 공통 여정·헤더·행동 레일·피드백 계층을 통합했다. |
+| 이미지 자산 판단 | `~/.codex/skills/imagegen/SKILL.md` 및 `~/.codex/skills/education-webapp-redesign/references/asset-safety.md` | 읽기 완료, 생성 호출은 생략 | 기존 인라인 SVG와 로컬 MP3가 학습 맥락을 충족하므로 새 이미지·외부 요청을 추가하지 않았다. |
 
 ## 향후 실행할 명령과 예상 결과
 

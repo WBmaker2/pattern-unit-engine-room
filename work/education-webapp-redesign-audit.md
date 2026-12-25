@@ -5,8 +5,8 @@
 - 대상: `/Volumes/ External Drive 256G/Dev2/codex/pattern-unit-engine-room`의 Vite + React + TypeScript 정적 SPA
 - 기준 문서: `2026-08-26-pattern-unit-engine-room-design.md`, `work/education-webapp-redesign-plan.md`
 - 확인 방법: 소스·테스트·스타일 정적 검토, 이전 로컬/Pages 첫 화면 캡처 검토, 기존 Vitest/Playwright 계약 확인, Impeccable audit reference 및 기계 탐지 실행
-- 스킬 상태(2026-08-30): `$impeccable`(`/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md`), `$ui-ux-pro-max`(`/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md`), `$redesign-existing-projects`(`/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md`), `$imagegen`(`/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`)을 실제 사용 가능한 목록에서 확인하고 지침을 읽었다. `$impeccable`의 `context.mjs`와 `detect.mjs`를 각 1회 실행했고, `$ui-ux-pro-max`의 `search.py` 디자인 시스템·접근성·React·타이포그래피 검색을 실행했으며, `$redesign-existing-projects` 지침으로 기존 Vite + React 구조를 구현했다. `$imagegen`은 자산 감사 결과 새 이미지가 필요하지 않아 생성 호출을 하지 않았다.
-- 탐지: `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src/App.tsx src/components src/features src/styles` 결과 `[]`.
+- 스킬 상태(2026-08-30): `$impeccable`(`~/.codex/skills/impeccable/SKILL.md`), `$ui-ux-pro-max`(`~/.codex/skills/ui-ux-pro-max/SKILL.md`), `$redesign-existing-projects`(`~/.codex/skills/redesign-existing-projects/SKILL.md`), `$imagegen`(`~/.codex/skills/imagegen/SKILL.md`)을 실제 사용 가능한 목록에서 확인하고 지침을 읽었다. `$impeccable`의 `context.mjs`와 `detect.mjs`를 각 1회 실행했고, `$ui-ux-pro-max`의 `search.py` 디자인 시스템·접근성·React·타이포그래피 검색을 실행했으며, `$redesign-existing-projects` 지침으로 기존 Vite + React 구조를 구현했다. `$imagegen`은 자산 감사 결과 새 이미지가 필요하지 않아 생성 호출을 하지 않았다.
+- 탐지: `node ~/.codex/skills/impeccable/scripts/detect.mjs --json src/App.tsx src/components src/features src/styles` 결과 `[]`.
 - 제외: VoiceOver 실행 및 사람 학습자 인터뷰를 수행했다고 주장하지 않음.
 
 ## Audit Health Score
